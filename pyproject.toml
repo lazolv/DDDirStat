@@ -12,6 +12,7 @@ disable = [
   "too-many-boolean-expressions",
   "too-few-public-methods",
   "too-many-instance-attributes",
+  "invalid-name",
 ]
 
 [tool.pylint]
