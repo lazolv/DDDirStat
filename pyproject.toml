@@ -1,27 +1,6 @@
 [tool.isort]
 profile = "black"
 
-[tool.pylint.messages]
-disable = [
-  "missing-module-docstring",
-  "missing-function-docstring",
-  "missing-class-docstring",
-  "too-many-locals",
-  "too-many-branches",
-  "too-many-statements",
-  "too-many-boolean-expressions",
-  "too-few-public-methods",
-  "too-many-instance-attributes",
-  "invalid-name",
-]
-
-[tool.pylint]
-max-line-length = 145
-
-# Pylint иначе будет утверждать, что пакета `pyqt6` нет
-[tool.pylint.main]
-extension-pkg-allow-list = ["PyQt6"]
-
 [tool.black]
 line-length = 145
 
